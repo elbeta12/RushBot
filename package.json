@@ -1,0 +1,23 @@
+{
+  "name": "vivet-bot",
+  "version": "1.0.0",
+  "description": "Bot oficial de Vivet con tickets, economía VivetCoins, salas y más",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.3.0",
+    "@libsql/client": "^0.17.0",
+    "better-sqlite3": "^9.4.3",
+    "discord-api-types": "^0.37.83",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1",
+    "firebase-admin": "^12.7.0",
+    "node.js": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
